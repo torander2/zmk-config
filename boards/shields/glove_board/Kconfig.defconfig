@@ -1,0 +1,16 @@
+if SHIELD_GLOVE_BOARD_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "glove_board"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif # SHIELD_GLOVE_BOARD_LEFT
+
+if SHIELD_GLOVE_BOARD_LEFT || SHIELD_GLOVE_BOARD_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif # SHIELD_GLOVE_BOARD_LEFT || SHIELD_GLOVE_BOARD_RIGHT

@@ -1,0 +1,5 @@
+config SHIELD_GLOVE_BOARD_LEFT
+    def_bool $(shields_list_contains,glove_board_left)
+
+config SHIELD_GLOVE_BOARD_RIGHT
+    def_bool $(shields_list_contains,glove_board_right)
